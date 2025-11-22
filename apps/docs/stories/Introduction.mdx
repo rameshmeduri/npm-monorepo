@@ -1,0 +1,64 @@
+import { Meta } from "@storybook/addon-docs/blocks";
+
+<Meta title="Introduction/Overview" />
+
+# 🏔️ App UI
+
+A component-driven design system combining modern SaaS clarity with southwestern-inspired natural motifs.
+
+## What is included
+
+- Tokens: colors, radius, shadows, fonts
+- Base primitives: Button, Input
+- Tailwind preset + CSS variables
+- Next.js demo + Storybook docs
+
+## Design philosophy
+
+- Nature + Precision
+- Functional Beauty
+- Human + Machine Harmony
+- Local Roots, Global Polish
+
+## Usage
+
+Install and import components from `@spgi/spgi-ui` and include token CSS from `@spgi/tokens/css/variables.css`.
+
+```tsx
+import { Button } from "@spgi/spgi-ui";
+```
+
+## Setup
+
+To match the demo styling, add the Tailwind preset and include the tokens CSS:
+
+1) Install helpers
+
+```bash
+npm i @spgi/tokens @spgi/config
+```
+
+2) Tailwind config
+
+```js
+// tailwind.config.js
+module.exports = {
+  content: [
+    "./app/**/*.{ts,tsx}",
+    "./components/**/*.{ts,tsx}",
+    "./pages/**/*.{ts,tsx}",
+    "./node_modules/@spgi/spgi-ui/dist/**/*.{js,ts}",
+  ],
+  presets: [require("@spgi/config/tailwind-preset")],
+};
+```
+
+3) Global CSS
+
+```css
+@import "@spgi/tokens/css/variables.css";
+```
+
+## Theming
+
+Add brand variants in `packages/themes` and expose overrides via CSS variables or Tailwind utilities.

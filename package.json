@@ -1,0 +1,31 @@
+{
+  "name": "spgi-ui",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "docs": "npm run dev --workspace=apps/docs",
+    "demo": "npm run dev --workspace=apps/demo",
+    "dev:all": "npm run dev --workspaces",
+    "build:all": "npm run build --workspaces",
+    "test:all": "npm run test --workspaces"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.0",
+    "@testing-library/user-event": "^14.6.1",
+    "@vitejs/plugin-react": "^5.1.1",
+    "@vitest/coverage-v8": "^4.0.12",
+    "jsdom": "^27.2.0",
+    "prettier": "^3.6.2",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.12"
+  },
+  "packageManager": "npm@11.6.2",
+  "engines": {
+    "node": ">=20.x"
+  }
+}

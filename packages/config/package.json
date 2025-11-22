@@ -1,0 +1,22 @@
+{
+  "name": "@spgi/config",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "main": "tailwind-preset.js",
+  "types": "index.d.ts",
+  "exports": {
+    "./tailwind-preset": {
+      "types": "./tailwind-preset.d.ts",
+      "default": "./tailwind-preset.js"
+    },
+    "./tsconfig": "./tsconfig.base.json"
+  },
+  "files": ["tailwind-preset.js", "tailwind-preset.d.ts", "tsconfig.base.json", "index.d.ts"],
+  "scripts": {
+    "prepublishOnly": "echo 'config ready'"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
